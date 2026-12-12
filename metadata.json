@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dragon boy | HaiZuka",
+  "description": "Web Game PokeMon MMO Play NOW.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
